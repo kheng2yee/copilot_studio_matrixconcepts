@@ -1,0 +1,1 @@
+length(body('Check_master')?['value'])
